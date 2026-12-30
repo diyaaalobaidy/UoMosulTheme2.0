@@ -17,9 +17,9 @@ A modern, Q1-inspired academic journal theme for **Open Journal Systems (OJS) 3.
 
 ## Installation (OJS 3.5+)
 
-1. Copy this directory into your OJS installation's `plugins/themes/` folder as `UoMosulTheme2.0`:
+1. Copy this directory into your OJS installation's `plugins/themes/` folder as `uoMosulTheme` (OJS 3.5 does not allow dots `.` in plugin directory names):
    ```bash
-   cp -r UoMosulTheme2.0 /path/to/ojs/plugins/themes/UoMosulTheme2.0
+   cp -r UoMosulTheme2.0 /path/to/ojs/plugins/themes/uoMosulTheme
    ```
 2. Log in to OJS as a Journal Manager or Site Administrator.
 3. Go to **Settings → Website → Plugins → Installed Plugins** and enable **UoMosulTheme2.0**.
