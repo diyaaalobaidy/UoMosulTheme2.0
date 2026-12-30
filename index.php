@@ -10,6 +10,6 @@
  * @brief Wrapper for UoMosulTheme 2.0 theme plugin.
  */
 
-require_once __DIR__ . '/UoMosulThemePlugin.php';
+require_once __DIR__ . '/UoMosulTheme2Plugin.php';
 
-return new \APP\plugins\themes\uoMosulTheme\UoMosulThemePlugin();
+return new \APP\plugins\themes\uoMosulTheme2\UoMosulTheme2Plugin();

@@ -9,10 +9,10 @@
   * Plugin version information for UoMosulTheme 2.0 (OJS 3.5+).
   -->
 <version>
-	<application>uoMosulTheme</application>
+	<application>uoMosulTheme2</application>
 	<type>plugins.themes</type>
 	<release>2.0.0.0</release>
 	<date>2026-12-30</date>
 	<lazy-load>1</lazy-load>
-	<class>UoMosulThemePlugin</class>
+	<class>UoMosulTheme2Plugin</class>
 </version>

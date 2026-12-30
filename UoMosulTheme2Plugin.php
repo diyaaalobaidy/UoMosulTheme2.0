@@ -12,11 +12,11 @@
  * @brief Q1-inspired academic journal theme for OJS 3.5+.
  */
 
-namespace APP\plugins\themes\uoMosulTheme;
+namespace APP\plugins\themes\uoMosulTheme2;
 
 use PKP\plugins\ThemePlugin;
 
-class UoMosulThemePlugin extends ThemePlugin
+class UoMosulTheme2Plugin extends ThemePlugin
 {
     /**
      * @copydoc ThemePlugin::isActive()
@@ -76,85 +76,85 @@ class UoMosulThemePlugin extends ThemePlugin
     {
         $this->addOption('colorPreset', 'FieldOptions', [
             'type' => 'radio',
-            'label' => __('plugins.themes.uoMosulTheme.option.colorPreset.label'),
-            'description' => __('plugins.themes.uoMosulTheme.option.colorPreset.description'),
+            'label' => __('plugins.themes.uoMosulTheme2.option.colorPreset.label'),
+            'description' => __('plugins.themes.uoMosulTheme2.option.colorPreset.description'),
             'options' => [
                 [
                     'value' => 'oxfordNavy',
-                    'label' => __('plugins.themes.uoMosulTheme.option.colorPreset.oxfordNavy'),
+                    'label' => __('plugins.themes.uoMosulTheme2.option.colorPreset.oxfordNavy'),
                 ],
                 [
                     'value' => 'natureCrimson',
-                    'label' => __('plugins.themes.uoMosulTheme.option.colorPreset.natureCrimson'),
+                    'label' => __('plugins.themes.uoMosulTheme2.option.colorPreset.natureCrimson'),
                 ],
                 [
                     'value' => 'lancetTeal',
-                    'label' => __('plugins.themes.uoMosulTheme.option.colorPreset.lancetTeal'),
+                    'label' => __('plugins.themes.uoMosulTheme2.option.colorPreset.lancetTeal'),
                 ],
                 [
                     'value' => 'cambridgeEmerald',
-                    'label' => __('plugins.themes.uoMosulTheme.option.colorPreset.cambridgeEmerald'),
+                    'label' => __('plugins.themes.uoMosulTheme2.option.colorPreset.cambridgeEmerald'),
                 ],
             ],
             'default' => 'oxfordNavy',
         ]);
 
         $this->addOption('accentColour', 'FieldColor', [
-            'label' => __('plugins.themes.uoMosulTheme.option.accentColour.label'),
-            'description' => __('plugins.themes.uoMosulTheme.option.accentColour.description'),
+            'label' => __('plugins.themes.uoMosulTheme2.option.accentColour.label'),
+            'description' => __('plugins.themes.uoMosulTheme2.option.accentColour.description'),
             'default' => '#C59B27',
         ]);
 
         $this->addOption('typography', 'FieldOptions', [
             'type' => 'radio',
-            'label' => __('plugins.themes.uoMosulTheme.option.typography.label'),
-            'description' => __('plugins.themes.uoMosulTheme.option.typography.description'),
+            'label' => __('plugins.themes.uoMosulTheme2.option.typography.label'),
+            'description' => __('plugins.themes.uoMosulTheme2.option.typography.description'),
             'options' => [
                 [
                     'value' => 'editorialSerif',
-                    'label' => __('plugins.themes.uoMosulTheme.option.typography.editorialSerif'),
+                    'label' => __('plugins.themes.uoMosulTheme2.option.typography.editorialSerif'),
                 ],
                 [
                     'value' => 'classicAcademic',
-                    'label' => __('plugins.themes.uoMosulTheme.option.typography.classicAcademic'),
+                    'label' => __('plugins.themes.uoMosulTheme2.option.typography.classicAcademic'),
                 ],
                 [
                     'value' => 'modernScience',
-                    'label' => __('plugins.themes.uoMosulTheme.option.typography.modernScience'),
+                    'label' => __('plugins.themes.uoMosulTheme2.option.typography.modernScience'),
                 ],
                 [
                     'value' => 'systemFast',
-                    'label' => __('plugins.themes.uoMosulTheme.option.typography.systemFast'),
+                    'label' => __('plugins.themes.uoMosulTheme2.option.typography.systemFast'),
                 ],
             ],
             'default' => 'editorialSerif',
         ]);
 
         $this->addOption('impactFactor', 'FieldText', [
-            'label' => __('plugins.themes.uoMosulTheme.option.impactFactor.label'),
-            'description' => __('plugins.themes.uoMosulTheme.option.impactFactor.description'),
+            'label' => __('plugins.themes.uoMosulTheme2.option.impactFactor.label'),
+            'description' => __('plugins.themes.uoMosulTheme2.option.impactFactor.description'),
             'default' => '',
         ]);
 
         $this->addOption('citeScore', 'FieldText', [
-            'label' => __('plugins.themes.uoMosulTheme.option.citeScore.label'),
-            'description' => __('plugins.themes.uoMosulTheme.option.citeScore.description'),
+            'label' => __('plugins.themes.uoMosulTheme2.option.citeScore.label'),
+            'description' => __('plugins.themes.uoMosulTheme2.option.citeScore.description'),
             'default' => '',
         ]);
 
         $this->addOption('quartileBadge', 'FieldText', [
-            'label' => __('plugins.themes.uoMosulTheme.option.quartileBadge.label'),
-            'description' => __('plugins.themes.uoMosulTheme.option.quartileBadge.description'),
+            'label' => __('plugins.themes.uoMosulTheme2.option.quartileBadge.label'),
+            'description' => __('plugins.themes.uoMosulTheme2.option.quartileBadge.description'),
             'default' => 'Q1 · Peer-Reviewed',
         ]);
 
         $this->addOption('showOpenAccessBadge', 'FieldOptions', [
             'type' => 'checkbox',
-            'label' => __('plugins.themes.uoMosulTheme.option.showOpenAccessBadge.label'),
+            'label' => __('plugins.themes.uoMosulTheme2.option.showOpenAccessBadge.label'),
             'options' => [
                 [
                     'value' => true,
-                    'label' => __('plugins.themes.uoMosulTheme.option.showOpenAccessBadge.description'),
+                    'label' => __('plugins.themes.uoMosulTheme2.option.showOpenAccessBadge.description'),
                 ],
             ],
             'default' => true,
@@ -236,7 +236,7 @@ class UoMosulThemePlugin extends ThemePlugin
      */
     public function getDisplayName()
     {
-        return __('plugins.themes.uoMosulTheme.name');
+        return __('plugins.themes.uoMosulTheme2.name');
     }
 
     /**
@@ -244,6 +244,6 @@ class UoMosulThemePlugin extends ThemePlugin
      */
     public function getDescription()
     {
-        return __('plugins.themes.uoMosulTheme.description');
+        return __('plugins.themes.uoMosulTheme2.description');
     }
 }

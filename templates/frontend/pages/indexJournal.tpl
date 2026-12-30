@@ -14,7 +14,7 @@
 					{if $activeTheme->getOption('quartileBadge')}
 						{$activeTheme->getOption('quartileBadge')|escape}
 					{else}
-						{translate key="plugins.themes.uoMosulTheme.openAccess"}
+						{translate key="plugins.themes.uoMosulTheme2.openAccess"}
 					{/if}
 				</div>
 				<h1 class="q1-hero__title">{$currentJournal->getLocalizedName()|escape}</h1>
@@ -25,11 +25,11 @@
 				{/if}
 				<div class="q1-hero__ctas">
 					<a href="{url page="about" op="submissions"}" class="q1-btn q1-btn--accent">
-						{translate key="plugins.themes.uoMosulTheme.submitManuscript"}
+						{translate key="plugins.themes.uoMosulTheme2.submitManuscript"}
 					</a>
 					{if $issue}
 						<a href="{url page="issue" op="current"}" class="q1-btn q1-btn--ghost-light">
-							{translate key="plugins.themes.uoMosulTheme.browseCurrentIssue"}
+							{translate key="plugins.themes.uoMosulTheme2.browseCurrentIssue"}
 						</a>
 					{/if}
 				</div>
@@ -40,13 +40,13 @@
 				{if $activeTheme->getOption('impactFactor')}
 					<div class="q1-hero__metric">
 						<div class="q1-hero__metric-value">{$activeTheme->getOption('impactFactor')|escape}</div>
-						<div class="q1-hero__metric-label">{translate key="plugins.themes.uoMosulTheme.impactFactor"}</div>
+						<div class="q1-hero__metric-label">{translate key="plugins.themes.uoMosulTheme2.impactFactor"}</div>
 					</div>
 				{/if}
 				{if $activeTheme->getOption('citeScore')}
 					<div class="q1-hero__metric">
 						<div class="q1-hero__metric-value">{$activeTheme->getOption('citeScore')|escape}</div>
-						<div class="q1-hero__metric-label">{translate key="plugins.themes.uoMosulTheme.citeScore"}</div>
+						<div class="q1-hero__metric-label">{translate key="plugins.themes.uoMosulTheme2.citeScore"}</div>
 					</div>
 				{/if}
 				{if $currentJournal->getData('onlineIssn')}
@@ -56,7 +56,7 @@
 					</div>
 				{/if}
 				<div class="q1-hero__metric">
-					<div class="q1-hero__metric-value" style="font-size: 1.15rem;">{translate key="plugins.themes.uoMosulTheme.openAccess"}</div>
+					<div class="q1-hero__metric-value" style="font-size: 1.15rem;">{translate key="plugins.themes.uoMosulTheme2.openAccess"}</div>
 					<div class="q1-hero__metric-label">CC-BY · Peer-Reviewed</div>
 				</div>
 			</div>

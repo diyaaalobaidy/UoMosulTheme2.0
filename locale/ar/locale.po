@@ -6,29 +6,29 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "plugins.themes.uoMosulTheme.name"
+msgid "plugins.themes.uoMosulTheme2.name"
 msgstr "UoMosulTheme2.0"
 
-msgid "plugins.themes.uoMosulTheme.description"
+msgid "plugins.themes.uoMosulTheme2.description"
 msgstr "قالب أكاديمي متطور لنظام OJS 3.5+ مستوحى من المجلات العالمية المصنفة ضمن الربع الأول Q1، مع دعم كامل للغة العربية واتجاه RTL."
 
-msgid "plugins.themes.uoMosulTheme.openAccess"
+msgid "plugins.themes.uoMosulTheme2.openAccess"
 msgstr "وصول مفتوح"
 
-msgid "plugins.themes.uoMosulTheme.submitManuscript"
+msgid "plugins.themes.uoMosulTheme2.submitManuscript"
 msgstr "تقديم بحث"
 
-msgid "plugins.themes.uoMosulTheme.browseCurrentIssue"
+msgid "plugins.themes.uoMosulTheme2.browseCurrentIssue"
 msgstr "تصفح العدد الحالي"
 
-msgid "plugins.themes.uoMosulTheme.impactFactor"
+msgid "plugins.themes.uoMosulTheme2.impactFactor"
 msgstr "معامل التأثير"
 
-msgid "plugins.themes.uoMosulTheme.citeScore"
+msgid "plugins.themes.uoMosulTheme2.citeScore"
 msgstr "CiteScore"
 
-msgid "plugins.themes.uoMosulTheme.copyDoi"
+msgid "plugins.themes.uoMosulTheme2.copyDoi"
 msgstr "نسخ DOI"
 
-msgid "plugins.themes.uoMosulTheme.copied"
+msgid "plugins.themes.uoMosulTheme2.copied"
 msgstr "تم النسخ!"

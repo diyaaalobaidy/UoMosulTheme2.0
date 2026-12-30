@@ -30,7 +30,7 @@
 						<span class="q1-issn">p-ISSN: {$currentJournal->getData('printIssn')|escape}</span>
 					{/if}
 					{if $activeTheme->getOption('showOpenAccessBadge')}
-						<span class="q1-badge q1-badge--oa">{translate key="plugins.themes.uoMosulTheme.openAccess"}</span>
+						<span class="q1-badge q1-badge--oa">{translate key="plugins.themes.uoMosulTheme2.openAccess"}</span>
 					{/if}
 				</div>
 				<div class="q1-utility-bar__user">
@@ -55,7 +55,7 @@
 				<div class="q1-masthead__actions">
 					{if $currentJournal}
 						<a href="{url page="about" op="submissions"}" class="q1-btn q1-btn--primary">
-							{translate key="plugins.themes.uoMosulTheme.submitManuscript"}
+							{translate key="plugins.themes.uoMosulTheme2.submitManuscript"}
 						</a>
 					{/if}
 					<button type="button" class="q1-mobile-toggle" aria-expanded="false" aria-controls="navigationPrimaryWrapper">

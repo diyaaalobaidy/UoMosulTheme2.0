@@ -13,7 +13,7 @@
 				<span class="q1-badge q1-badge--section">{$section->getLocalizedTitle()|escape}</span>
 			{/if}
 			{if $activeTheme->getOption('showOpenAccessBadge')}
-				<span class="q1-badge q1-badge--oa">{translate key="plugins.themes.uoMosulTheme.openAccess"}</span>
+				<span class="q1-badge q1-badge--oa">{translate key="plugins.themes.uoMosulTheme2.openAccess"}</span>
 			{/if}
 		</div>
 
@@ -45,8 +45,8 @@
 			{assign var=doiUrl value="https://doi.org/`$doi`"}
 			<div class="q1-article-header__doi">
 				<span class="q1-mono">DOI: <a href="{$doiUrl|escape}" rel="noopener noreferrer">{$doiUrl|escape}</a></span>
-				<button type="button" class="q1-copy-btn" data-q1-copy="{$doiUrl|escape}" data-q1-copied="{translate|escape key="plugins.themes.uoMosulTheme.copied"}">
-					{translate key="plugins.themes.uoMosulTheme.copyDoi"}
+				<button type="button" class="q1-copy-btn" data-q1-copy="{$doiUrl|escape}" data-q1-copied="{translate|escape key="plugins.themes.uoMosulTheme2.copied"}">
+					{translate key="plugins.themes.uoMosulTheme2.copyDoi"}
 				</button>
 			</div>
 		{/if}

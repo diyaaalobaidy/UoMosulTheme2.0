@@ -13,7 +13,7 @@
 			{/if}
 		{/if}
 		{if $activeTheme->getOption('showOpenAccessBadge')}
-			<span class="q1-badge q1-badge--oa">{translate key="plugins.themes.uoMosulTheme.openAccess"}</span>
+			<span class="q1-badge q1-badge--oa">{translate key="plugins.themes.uoMosulTheme2.openAccess"}</span>
 		{/if}
 	</div>
 
