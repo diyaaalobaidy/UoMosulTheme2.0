@@ -1,0 +1,176 @@
+/**
+ * @file styles/components.less
+ * Buttons, badges, containers, breadcrumbs, and OJS sidebar blocks.
+ */
+
+.q1-container,
+.pkp_structure_content {
+	max-width: @q1-max-width;
+	margin-left: auto;
+	margin-right: auto;
+	padding-left: 1.5rem;
+	padding-right: 1.5rem;
+}
+
+.pkp_structure_content {
+	padding-top: 2rem;
+	padding-bottom: 3.5rem;
+	background: transparent;
+}
+
+// Editorial Buttons
+.q1-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
+	padding: 0.65rem 1.35rem;
+	font-family: @q1-font-body;
+	font-size: 0.92rem;
+	font-weight: 600;
+	border-radius: @q1-radius-sm;
+	border: 1px solid transparent;
+	cursor: pointer;
+	text-decoration: none !important;
+	transition: all @q1-transition;
+
+	&--primary {
+		background-color: @q1-primary;
+		color: #FFFFFF;
+
+		&:hover, &:focus {
+			background-color: @q1-primary-light;
+			color: #FFFFFF;
+			box-shadow: @q1-shadow-sm;
+		}
+	}
+
+	&--accent {
+		background-color: @q1-accent;
+		color: @q1-primary-dark;
+
+		&:hover, &:focus {
+			filter: brightness(1.06);
+			color: @q1-primary-dark;
+		}
+	}
+
+	&--outline {
+		background-color: transparent;
+		border-color: @q1-primary;
+		color: @q1-primary;
+
+		&:hover, &:focus {
+			background-color: @q1-primary;
+			color: #FFFFFF;
+		}
+	}
+
+	&--ghost-light {
+		background-color: rgba(255, 255, 255, 0.12);
+		border-color: rgba(255, 255, 255, 0.35);
+		color: #FFFFFF;
+
+		&:hover, &:focus {
+			background-color: rgba(255, 255, 255, 0.22);
+			color: #FFFFFF;
+		}
+	}
+}
+
+// Open Access & Prestige Badges
+.q1-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	padding: 0.2rem 0.6rem;
+	border-radius: 999px;
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+
+	&--oa {
+		background-color: @q1-oa-bg;
+		color: @q1-oa-orange;
+		border: 1px solid fade(@q1-oa-orange, 25%);
+	}
+
+	&--prestige {
+		background-color: fade(@q1-accent, 16%);
+		color: @q1-accent;
+		border: 1px solid fade(@q1-accent, 40%);
+	}
+
+	&--section {
+		background-color: @q1-bg-tint;
+		color: @q1-primary;
+		border-radius: @q1-radius-sm;
+	}
+}
+
+// OJS Galley Link Buttons
+.obj_galley_link {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	padding: 0.35rem 0.85rem;
+	font-size: 0.82rem;
+	font-weight: 600;
+	border-radius: @q1-radius-sm;
+	border: 1px solid @q1-primary;
+	color: @q1-primary;
+	background: @q1-bg-surface;
+	text-decoration: none !important;
+	transition: all @q1-transition;
+
+	&:hover, &:focus {
+		background-color: @q1-primary;
+		color: #FFFFFF;
+	}
+
+	&.pdf {
+		background-color: @q1-primary;
+		color: #FFFFFF;
+
+		&:hover, &:focus {
+			background-color: @q1-primary-light;
+		}
+	}
+}
+
+// Sidebar Blocks
+.pkp_structure_sidebar {
+	.pkp_block {
+		background: @q1-bg-surface;
+		border: 1px solid @q1-border;
+		border-top: 3px solid @q1-primary;
+		border-radius: @q1-radius-sm;
+		padding: 1.25rem;
+		margin-bottom: 1.5rem;
+		box-shadow: @q1-shadow-sm;
+
+		.title {
+			font-family: @q1-font-heading;
+			font-size: 1.05rem;
+			color: @q1-ink-primary;
+			margin-bottom: 0.85rem;
+			padding-bottom: 0.5rem;
+			border-bottom: 1px solid @q1-border;
+		}
+	}
+}
+
+// Reading Progress Bar (Article Pages — GPU-composited)
+.q1-reading-progress {
+	position: fixed;
+	top: 0;
+	left: 0;
+	height: 3px;
+	width: 100%;
+	background: linear-gradient(90deg, @q1-primary, @q1-accent);
+	z-index: 9999;
+	transform: scaleX(0);
+	transform-origin: left center;
+	will-change: transform;
+}

@@ -1,0 +1,167 @@
+/**
+ * @file styles/homepage.less
+ * Editorial Hero, Q1 Metrics Strip, Current Issue Showcase, and Announcements.
+ */
+
+.q1-hero {
+	background: linear-gradient(135deg, @q1-primary-dark 0%, @q1-primary 62%, @q1-primary-light 100%);
+	color: #FFFFFF;
+	padding: 3.5rem 0 3rem;
+	border-bottom: 4px solid @q1-accent;
+	position: relative;
+	overflow: hidden;
+
+	&__grid {
+		display: grid;
+		grid-template-columns: 1.45fr 1fr;
+		gap: 2.5rem;
+		align-items: center;
+	}
+
+	&__eyebrow {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+		font-size: 0.78rem;
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 0.12em;
+		color: @q1-accent;
+		margin-bottom: 0.85rem;
+	}
+
+	&__title {
+		color: #FFFFFF;
+		font-size: clamp(2rem, 3.2vw, 2.75rem);
+		margin-bottom: 1rem;
+		line-height: 1.15;
+	}
+
+	&__desc {
+		color: rgba(255, 255, 255, 0.88);
+		font-size: 1.05rem;
+		max-width: 60ch;
+		margin-bottom: 1.75rem;
+	}
+
+	&__ctas {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.85rem;
+	}
+
+	&__metrics {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 1rem;
+		background: rgba(255, 255, 255, 0.08);
+		border: 1px solid rgba(255, 255, 255, 0.16);
+		border-radius: @q1-radius-md;
+		padding: 1.5rem;
+	}
+
+	&__metric {
+		padding: 0.75rem;
+		border-left: 2px solid @q1-accent;
+
+		&-value {
+			font-family: @q1-font-heading;
+			font-size: 1.85rem;
+			font-weight: 700;
+			color: #FFFFFF;
+			line-height: 1.1;
+		}
+
+		&-label {
+			font-size: 0.78rem;
+			text-transform: uppercase;
+			letter-spacing: 0.08em;
+			color: rgba(255, 255, 255, 0.75);
+			margin-top: 0.25rem;
+		}
+	}
+}
+
+.q1-issue-showcase {
+	margin-top: 2.5rem;
+	background: @q1-bg-surface;
+	border: 1px solid @q1-border;
+	border-radius: @q1-radius-md;
+	padding: 2rem;
+	box-shadow: @q1-shadow-sm;
+
+	&__header {
+		display: flex;
+		align-items: flex-start;
+		gap: 2rem;
+		padding-bottom: 1.75rem;
+		margin-bottom: 1.75rem;
+		border-bottom: 1px solid @q1-border;
+	}
+
+	&__cover {
+		flex: 0 0 175px;
+
+		img {
+			width: 100%;
+			height: auto;
+			border-radius: @q1-radius-sm;
+			border: 1px solid @q1-border;
+			box-shadow: @q1-shadow-md;
+		}
+	}
+
+	&__meta {
+		flex: 1;
+	}
+
+	&__vol {
+		font-family: @q1-font-mono;
+		font-size: 0.85rem;
+		color: @q1-primary;
+		font-weight: 600;
+		margin-bottom: 0.35rem;
+	}
+}
+
+.q1-announcements {
+	margin-top: 2.5rem;
+
+	&__grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+		gap: 1.25rem;
+		margin-top: 1rem;
+	}
+
+	&__card {
+		background: @q1-bg-surface;
+		border: 1px solid @q1-border;
+		border-left: 3px solid @q1-accent;
+		border-radius: @q1-radius-sm;
+		padding: 1.25rem 1.4rem;
+		transition: transform @q1-transition, box-shadow @q1-transition;
+
+		&:hover {
+			transform: translateY(-2px);
+			box-shadow: @q1-shadow-md;
+		}
+
+		.date {
+			font-family: @q1-font-mono;
+			font-size: 0.78rem;
+			color: @q1-ink-muted;
+			margin-bottom: 0.4rem;
+		}
+	}
+}
+
+@media (max-width: 860px) {
+	.q1-hero__grid {
+		grid-template-columns: 1fr;
+	}
+
+	.q1-issue-showcase__header {
+		flex-direction: column;
+	}
+}

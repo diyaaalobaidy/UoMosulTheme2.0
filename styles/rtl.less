@@ -1,0 +1,25 @@
+/**
+ * @file styles/rtl.less
+ * Right-to-Left (Arabic) typographic and directional adjustments.
+ */
+
+html[dir="rtl"] {
+	body {
+		font-family: "IBM Plex Sans Arabic", "Tajawal", "Segoe UI", Tahoma, sans-serif;
+	}
+
+	.q1-hero__metric {
+		border-left: none;
+		border-right: 2px solid var(--q1-accent);
+	}
+
+	.q1-announcements__card {
+		border-left: 1px solid var(--q1-border);
+		border-right: 3px solid var(--q1-accent);
+	}
+
+	.q1-nav-bar .pkp_navigation_primary > li ul {
+		left: auto;
+		right: 0;
+	}
+}

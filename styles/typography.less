@@ -1,0 +1,77 @@
+/**
+ * @file styles/typography.less
+ * Editorial typography scale and base document styling.
+ */
+
+html {
+	font-size: 16px;
+	scroll-behavior: smooth;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+body {
+	margin: 0;
+	background-color: @q1-bg-page;
+	color: @q1-ink-primary;
+	font-family: @q1-font-body;
+	font-size: 1rem;
+	line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, h6,
+.pkp_page_title {
+	font-family: @q1-font-heading;
+	color: @q1-ink-primary;
+	font-weight: 700;
+	line-height: 1.22;
+	letter-spacing: -0.015em;
+	margin-top: 0;
+}
+
+h1 { font-size: clamp(1.85rem, 2.8vw, 2.5rem); }
+h2 { font-size: clamp(1.4rem, 2.1vw, 1.85rem); }
+h3 { font-size: 1.25rem; }
+h4 { font-size: 1.05rem; }
+
+a {
+	color: @q1-primary;
+	text-decoration: none;
+	transition: color @q1-transition, border-color @q1-transition;
+
+	&:hover,
+	&:focus {
+		color: @q1-primary-light;
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+}
+
+.q1-mono,
+.doi .value,
+.q1-issn {
+	font-family: @q1-font-mono;
+	font-size: 0.85em;
+	letter-spacing: -0.01em;
+}
+
+.q1-section-eyebrow {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	font-family: @q1-font-body;
+	font-size: 0.75rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
+	color: @q1-primary;
+	margin-bottom: 0.5rem;
+
+	&::before {
+		content: "";
+		display: inline-block;
+		width: 18px;
+		height: 2px;
+		background-color: @q1-accent;
+	}
+}

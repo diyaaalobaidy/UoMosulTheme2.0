@@ -1,0 +1,100 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: UoMosulTheme 2.0\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.themes.uoMosulTheme.name"
+msgstr "UoMosulTheme2.0"
+
+msgid "plugins.themes.uoMosulTheme.description"
+msgstr "A refined OJS 3.5+ theme inspired by top Q1 international journals, featuring editorial serif typography, structured article layouts, journal metrics banners, and full RTL support."
+
+msgid "plugins.themes.uoMosulTheme.option.colorPreset.label"
+msgstr "Editorial Color Palette"
+
+msgid "plugins.themes.uoMosulTheme.option.colorPreset.description"
+msgstr "Choose a prestigious academic color palette inspired by leading Q1 publishers."
+
+msgid "plugins.themes.uoMosulTheme.option.colorPreset.oxfordNavy"
+msgstr "Oxford Navy (Deep Navy & Academic Gold)"
+
+msgid "plugins.themes.uoMosulTheme.option.colorPreset.natureCrimson"
+msgstr "Nature Crimson (Burgundy & Warm Brass)"
+
+msgid "plugins.themes.uoMosulTheme.option.colorPreset.lancetTeal"
+msgstr "Lancet Teal (Clinical Teal & Gold)"
+
+msgid "plugins.themes.uoMosulTheme.option.colorPreset.cambridgeEmerald"
+msgstr "Cambridge Emerald (Forest Green & Brass)"
+
+msgid "plugins.themes.uoMosulTheme.option.accentColour.label"
+msgstr "Accent Color"
+
+msgid "plugins.themes.uoMosulTheme.option.accentColour.description"
+msgstr "Used for subtle editorial rules, highlights, and prestige badges."
+
+msgid "plugins.themes.uoMosulTheme.option.typography.label"
+msgstr "Typography Pairing"
+
+msgid "plugins.themes.uoMosulTheme.option.typography.description"
+msgstr "Select the heading and body font pairing for your journal."
+
+msgid "plugins.themes.uoMosulTheme.option.typography.editorialSerif"
+msgstr "Editorial Serif + Clean Sans (Newsreader & Source Sans 3)"
+
+msgid "plugins.themes.uoMosulTheme.option.typography.classicAcademic"
+msgstr "Classic Academic (Playfair Display & Lora)"
+
+msgid "plugins.themes.uoMosulTheme.option.typography.modernScience"
+msgstr "Modern Scientific (Merriweather & Inter)"
+
+msgid "plugins.themes.uoMosulTheme.option.typography.systemFast"
+msgstr "System Fonts (Fastest · No External Requests)"
+
+msgid "plugins.themes.uoMosulTheme.option.impactFactor.label"
+msgstr "Impact Factor (Optional)"
+
+msgid "plugins.themes.uoMosulTheme.option.impactFactor.description"
+msgstr "Display your journal's Impact Factor in the hero metrics strip (e.g., 6.4)."
+
+msgid "plugins.themes.uoMosulTheme.option.citeScore.label"
+msgstr "CiteScore (Optional)"
+
+msgid "plugins.themes.uoMosulTheme.option.citeScore.description"
+msgstr "Display your journal's Scopus CiteScore in the hero metrics strip (e.g., 9.2)."
+
+msgid "plugins.themes.uoMosulTheme.option.quartileBadge.label"
+msgstr "Journal Indexing / Quartile Badge"
+
+msgid "plugins.themes.uoMosulTheme.option.quartileBadge.description"
+msgstr "Short prestige label shown in the masthead (e.g., Q1 · Peer-Reviewed)."
+
+msgid "plugins.themes.uoMosulTheme.option.showOpenAccessBadge.label"
+msgstr "Open Access Badge"
+
+msgid "plugins.themes.uoMosulTheme.option.showOpenAccessBadge.description"
+msgstr "Display an Open Access indicator in the header and article pages."
+
+msgid "plugins.themes.uoMosulTheme.openAccess"
+msgstr "Open Access"
+
+msgid "plugins.themes.uoMosulTheme.submitManuscript"
+msgstr "Submit Manuscript"
+
+msgid "plugins.themes.uoMosulTheme.browseCurrentIssue"
+msgstr "Browse Current Issue"
+
+msgid "plugins.themes.uoMosulTheme.impactFactor"
+msgstr "Impact Factor"
+
+msgid "plugins.themes.uoMosulTheme.citeScore"
+msgstr "CiteScore"
+
+msgid "plugins.themes.uoMosulTheme.copyDoi"
+msgstr "Copy DOI"
+
+msgid "plugins.themes.uoMosulTheme.copied"
+msgstr "Copied!"

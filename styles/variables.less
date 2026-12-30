@@ -1,0 +1,59 @@
+/**
+ * @file styles/variables.less
+ * Design tokens & LESS variables inspired by top Q1 academic journals.
+ */
+
+// Overridden dynamically by UoMosulThemePlugin::buildLessVariables()
+@q1-primary: #0B2545;
+@q1-primary-dark: #071930;
+@q1-primary-light: #163A66;
+@q1-accent: #C59B27;
+
+@q1-font-heading: "Newsreader", Georgia, "Times New Roman", serif;
+@q1-font-body: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+@q1-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+// Paper & Editorial Surfaces
+@q1-bg-page: #FAFAF8;
+@q1-bg-surface: #FFFFFF;
+@q1-bg-subtle: #F3F2EE;
+@q1-bg-tint: #EEF2F7;
+
+// Ink & Borders
+@q1-ink-primary: #181C20;
+@q1-ink-secondary: #4A5568;
+@q1-ink-muted: #6E7A8A;
+@q1-border: #E2E0DA;
+@q1-border-strong: #C9C5BC;
+
+// Semantic
+@q1-oa-orange: #D96B27;
+@q1-oa-bg: #FFF5EE;
+@q1-success: #1B6B46;
+
+// Layout
+@q1-max-width: 1240px;
+@q1-reading-width: 72ch;
+@q1-radius-sm: 4px;
+@q1-radius-md: 8px;
+@q1-radius-lg: 12px;
+@q1-shadow-sm: 0 1px 3px rgba(11, 37, 69, 0.06);
+@q1-shadow-md: 0 6px 20px rgba(11, 37, 69, 0.08);
+@q1-transition: 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+
+:root {
+	--q1-primary: @q1-primary;
+	--q1-primary-dark: @q1-primary-dark;
+	--q1-primary-light: @q1-primary-light;
+	--q1-accent: @q1-accent;
+	--q1-font-heading: @q1-font-heading;
+	--q1-font-body: @q1-font-body;
+	--q1-font-mono: @q1-font-mono;
+	--q1-bg-page: @q1-bg-page;
+	--q1-bg-surface: @q1-bg-surface;
+	--q1-bg-subtle: @q1-bg-subtle;
+	--q1-ink-primary: @q1-ink-primary;
+	--q1-ink-secondary: @q1-ink-secondary;
+	--q1-ink-muted: @q1-ink-muted;
+	--q1-border: @q1-border;
+}
