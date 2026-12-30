@@ -72,14 +72,16 @@
 				{foreach name=announcements from=$announcements item=announcement}
 					{if $smarty.foreach.announcements.iteration > $numAnnouncementsHomepage}{break}{/if}
 					<article class="q1-announcements__card">
-						<div class="date">{$announcement->getDatePosted()|date_format:$dateFormatShort}</div>
+						{if $announcement->datePosted}
+							<div class="date">{$announcement->datePosted|date_format:$dateFormatShort}</div>
+						{/if}
 						<h3>
-							<a href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="announcement" op="view" path=$announcement->getId()}">
-								{$announcement->getLocalizedTitle()|escape}
+							<a href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="announcement" op="view" path=$announcement->id}">
+								{$announcement->getLocalizedData('title')|escape}
 							</a>
 						</h3>
-						{if $announcement->getLocalizedDescriptionShort()}
-							<p>{$announcement->getLocalizedDescriptionShort()|strip_tags|truncate:150|escape}</p>
+						{if $announcement->getLocalizedData('descriptionShort')}
+							<p>{$announcement->getLocalizedData('descriptionShort')|strip_tags|truncate:150|escape}</p>
 						{/if}
 					</article>
 				{/foreach}
